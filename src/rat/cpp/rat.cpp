@@ -1,6 +1,7 @@
 #include <rat.hpp>
+#include <config.hpp>
 
-Rat::Rat(): lhost(LHOST), lport(LPORT) {
+Rat::Rat(): lhost(LHOST_CONF), lport(LPORT_CONF) {
     // Before using WinSock you must initialize the API
     // before using any socket related functonality
     WSADATA wsaData;

